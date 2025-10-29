@@ -13,6 +13,7 @@ if float(number2) != 0:
     print("The quotient of {0} and {1} is {2}".format(number1, number2, quotient))
 else:
     print("Cannot divide by zero")  
+    
 modulus = float(number1) % float(number2)
 print("The modulus of {0} and {1} is {2}".format(number1, number2, modulus))
 exponentiation = float(number1) ** float(number2)
@@ -20,4 +21,5 @@ print("The exponentiation of {0} to the power of {1} is {2}".format(number1, num
 floor_division = float(number1) // float(number2)
 print("The floor division of {0} and {1} is {2}".format(number1, number2, floor_division))
 print("Calculator operations completed.")
+
 
